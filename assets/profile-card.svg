@@ -1231,8 +1231,11 @@
 <rect width="8" height="8" rx="2" x="510" y="60" fill="#115e59" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.87s"/>
 </rect>
-<rect width="8" height="8" rx="2" x="520" y="0" fill="#1c1c22" opacity="0">
+<rect width="8" height="8" rx="2" x="520" y="0" fill="#115e59" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.6s"/>
+</rect>
+<rect width="8" height="8" rx="2" x="520" y="10" fill="#115e59" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.61s"/>
 </rect>
 
   <text x="264.0" y="94" text-anchor="middle" fill="#2dd4bf" font-size="11" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
@@ -1253,11 +1256,11 @@
   <g transform="translate(0,122)">
     <line x1="0" y1="-12" x2="548" y2="-12" stroke="#27272a"/>
     <text x="0" y="8" fill="#a1a1aa" font-size="10" letter-spacing="0.08em" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">ACTIVE DAYS</text>
-    <text x="0" y="34" fill="#fafafa" font-size="20" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">167</text>
+    <text x="0" y="34" fill="#fafafa" font-size="20" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">169</text>
     <text x="177.33333333333334" y="8" fill="#a1a1aa" font-size="10" letter-spacing="0.08em" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">BEST DAY</text>
     <text x="177.33333333333334" y="34" fill="#fafafa" font-size="20" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">71</text>
     <text x="354.6666666666667" y="8" fill="#a1a1aa" font-size="10" letter-spacing="0.08em" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">AVG / ACTIVE DAY</text>
-    <text x="354.6666666666667" y="34" fill="#fafafa" font-size="20" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">8.7</text>
+    <text x="354.6666666666667" y="34" fill="#fafafa" font-size="20" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">8.4</text>
   </g></g>
   
 </g>
@@ -1296,7 +1299,7 @@
 </g>
 
   <text x="18" y="492" fill="#52525b" font-size="9" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">by DinonowDev</text>
-  <text x="902" y="492" text-anchor="end" fill="#52525b" font-size="9" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">2026-12-27</text>
+  <text x="902" y="492" text-anchor="end" fill="#52525b" font-size="9" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">2026-12-28</text>
   
   <defs>
     <clipPath id="spidey-mask-clip">
